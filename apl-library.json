@@ -1,0 +1,20 @@
+{
+  "name": "beniget",
+  "package": "beniget",
+  "version": "1.0.0",
+  "title": "مكتبة beniget — مكتبة beniget للغة APL للغة APL",
+  "description": "مكتبة beniget للغة APL. كلمات عربية للغة APL تلف حزمة beniget.",
+  "entry": "beniget_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "beniget"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "beniget"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-beniget"
+}
