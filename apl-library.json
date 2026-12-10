@@ -3,7 +3,7 @@
  "package": "beniget",
  "version": "1.0.0",
  "title": "مكتبة beniget للغة APL",
- "description": "مكتبة beniget للغة APL. كلمات عربية للغة APL تلف حزمة beniget.",
+ "description": "استخراج معلومات دلالية من كود بايثون الساكن بأسماء عربية: الأسلاف والتعليمات الحاوية.",
  "entry": "beniget_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
